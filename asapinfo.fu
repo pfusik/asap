@@ -1329,7 +1329,8 @@ public class ASAPInfo
 				else {
 					if (argEnd < 0)
 						argEnd = moduleIndex;
-					if (c == '\n')
+					// tolerate CR without LF
+					if (c == '\n' || (c == '\r' && moduleIndex + 1 < moduleLen && module[moduleIndex + 1] != '\n'))
 						break;
 				}
 				if (++moduleIndex >= moduleLen)
