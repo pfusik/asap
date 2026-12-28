@@ -681,6 +681,9 @@ public class ASAP
 			return;
 		}
 #endif
+		// Some rips install their VBLK handler in INIT with JMP SETVBV.
+		// There's no OS, but PLAYER is called anyway, so just return.
+		Cpu.Memory[0xe45c] = 0x60; // RTS
 		int moduleIndex = ModuleInfo.HeaderLen + 2;
 		while (moduleIndex + 5 <= moduleLen) {
 			int startAddr = ASAPInfo.GetWord(module, moduleIndex);
