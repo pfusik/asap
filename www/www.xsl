@@ -117,7 +117,7 @@
 
 	<xsl:template match="download">
 		<xsl:variable name="file" select="concat(@prefix, $version, @suffix)" />
-		<a href="https://sourceforge.net/projects/asap/files/asap/{$version}/{$file}/download"><xsl:value-of select="$file" /></a>
+		<a href="https://github.com/pfusik/asap/releases/download/asap-{$version}/{$file}"><xsl:value-of select="$file" /></a>
 	</xsl:template>
 
 	<xsl:template match="authors">
