@@ -56,7 +56,7 @@
 		<li><a href="https://www.rockbox.org/">Rockbox</a> - open source firmware for MP3 players</li>
 		<li><a href="https://github.com/bzr-player/bzr-player">BZR Player 2</a> - player for Windows and Linux</li>
 		<li>Game Music Gear MX - player for PlayStation Portable</li>
-		<li><a href="https://yoyofr.blogspot.com/p/modizer.html">Modizer</a> - player for iPhone, iPod and iPad</li>
+		<li><a href="https://modizer.app">Modizer</a> - player for iOS and macOS</li>
 		<li><a href="https://www.chipamp.org/">Chipamp</a> - bundle of plugins for Winamp</li>
 		<li><a href="http://atari-sounds.fatmagnus.ppa.pl/">Atari Sounds For The Masses</a> - GUI frontend to asapconv for macOS</li>
 		<li><a href="http://dangerousprototypes.com/forum/viewtopic.php?t=3944">Atari POKEY 8-bit Computer Sound on PIC32</a> - ASAP on a microcontroller</li>
@@ -67,6 +67,6 @@
 		<li><a href="https://github.com/1ucasvb/pokey2midi">POKEY2MIDI</a> - converter to MIDI music files</li>
 		<li><a href="https://turgen.sourceforge.io">TURGEN</a> - tool for authoring tapes with software for Atari 8-bit computers</li>
 		<li><a href="https://www.wudsn.com/index.php/ide">WUDSN IDE</a> - Eclipse plugin for 8-bit software development</li>
-		<li><a href="https://rewamp.app">Rewamp</a> - macOS/Windows/Linux/Android/iOS player</li>
+		<li><a href="https://rewamp.app">Rewamp</a> - macOS/Windows/Linux/Android/iOS/web player</li>
 	</ul>
 </page>
